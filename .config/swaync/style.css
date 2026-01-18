@@ -1,0 +1,148 @@
+/* Global Styles */
+* {
+    font-family: "JetBrainsMono Nerd Font", "Roboto", sans-serif;
+    font-size: 14px;
+}
+
+/* Control Center - The main panel */
+.control-center {
+    background: rgba(30, 30, 30, 0.4); /* Very transparent for blur */
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin: 10px;
+    padding: 10px;
+}
+
+/* Notification Window - The popup notifications */
+.notification-row {
+    outline: none;
+    margin-bottom: 5px;
+}
+
+.notification {
+    background: rgba(30, 30, 30, 0.4);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    padding: 0;
+    margin: 10px;
+}
+
+/* Notification Content */
+.notification-content {
+    background: transparent;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.summary {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.body {
+    font-size: 14px;
+    color: #eeeeee;
+}
+
+.time {
+    font-size: 12px;
+    color: #bbbbbb;
+    margin-right: 10px;
+}
+
+/* Close Button */
+.close-button {
+    background: transparent;
+    color: #ffffff;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 12px;
+    padding: 0;
+    margin: 0;
+}
+
+.close-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Widgets in Control Center */
+.widget-title {
+    color: #ffffff;
+    background: rgba(30, 30, 30, 0.4);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.widget-title > button {
+    font-size: 14px;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 5px 10px;
+}
+
+.widget-title > button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.widget-dnd {
+    background: rgba(30, 30, 30, 0.4);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 12px;
+    color: #ffffff;
+}
+
+.widget-dnd > switch {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+}
+
+.widget-dnd > switch:checked {
+    background: #6272a4; /* Dracula-ish */
+}
+
+.widget-mpris {
+    background: rgba(30, 30, 30, 0.4);
+    padding: 10px;
+    margin: 10px;
+    border-radius: 12px;
+    color: #ffffff;
+}
+
+.widget-mpris-player {
+    padding: 5px;
+    margin: 0;
+}
+
+.widget-mpris-title {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.widget-mpris-subtitle {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* Buttons inside notifications */
+.notification-action {
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    padding: 5px 10px;
+    margin: 5px;
+}
+
+.notification-action:hover {
+    background: rgba(255, 255, 255, 0.2);
+}

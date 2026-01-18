@@ -1,0 +1,158 @@
+@import 'colors/matugen.css';
+
+* {
+    border: none;
+    font-family: "Adwaita Sans", "JetBrainsMono Nerd Font Propo", Roboto, Helvetica, Arial, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    min-height: 0;
+}
+
+/* BAR ITSELF — NOTHING */
+window#waybar {
+    background: transparent;
+}
+
+/* Tooltips */
+tooltip {
+    background: rgba(25, 25, 25, 0.95);
+    border-radius: 10px;
+}
+
+tooltip label {
+    color: white;
+}
+
+/* Margins */
+.modules-left {
+    margin-left: 12px;
+}
+
+.modules-right {
+    margin-right: 12px;
+}
+
+/* MODULES — FAKE GLASS (TRANSPARENCY ONLY) */
+#custom-launcher,
+#clock,
+#workspaces,
+#custom-notification,
+#custom-media,
+#custom-pacman,
+#custom-weather,
+#pulseaudio,
+#battery,
+#network,
+#bluetooth,
+#power-profiles-daemon {
+    background-color: rgba(30, 30, 30, 0.6);
+    color: @primary;
+    padding: 6px 12px;
+    margin-right: 8px;
+    border-radius: 16px;
+}
+
+#power-profiles-daemon {
+    margin-right: 0;
+}
+
+/* Workspaces container */
+#workspaces {
+    padding: 4px;
+}
+
+/* Workspace buttons — FIXED SIZE */
+#workspaces button {
+    padding: 4px 10px;
+    margin: 0 3px;
+    min-width: 32px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.6);
+    transition: background-color 1s ease, color 0.5s ease;
+}
+
+/* Active workspace — NO SIZE CHANGE */
+#workspaces button.active {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: rgba(20, 20, 20, 0.95);
+}
+
+/* Hover */
+#workspaces button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: rgba(20, 20, 20, 0.95);
+}
+
+/* Urgent */
+#workspaces button.urgent {
+    background-color: rgba(255, 80, 80, 0.9);
+    color: white;
+}
+
+
+#workspaces button {
+    padding: 4px 10px;
+    margin: 0 3px;
+    min-width: 32px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: rgba(255, 255, 255, 0.6);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+#workspaces button.active {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: rgba(20, 20, 20, 0.95);
+}
+
+#workspaces button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: rgba(20, 20, 20, 0.95);
+}
+
+#workspaces button.urgent {
+    background-color: rgba(255, 80, 80, 0.9);
+    color: white;
+}
+
+
+#workspaces button {
+    padding: 4px 10px;
+    margin: 0 3px;
+    border-radius: 14px;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: transparent;
+}
+
+#workspaces button.active {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: rgba(20, 20, 20, 0.9);
+    min-width: 40px;
+}
+
+#workspaces button:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+#workspaces button.urgent {
+    background-color: rgba(255, 80, 80, 0.9);
+    color: white;
+}
+
+/* Workspace buttons — text color fix */
+#workspaces button {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+#workspaces button.active {
+    color: rgba(20, 20, 20, 0.95);
+}
+
+#workspaces button:hover {
+    color: rgba(20, 20, 20, 0.95);
+}
+
+#workspaces button.urgent {
+    color: white;
+}
